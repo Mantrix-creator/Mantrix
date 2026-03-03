@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mantrix | The Enterprise AI Inference Engine</title>
+    <meta name="description"
+        content="Mantrix is a powerful, effortlessly deployable AI inference engine featuring local LLM runtime, multi-provider cloud integration, and enterprise-grade privacy.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="ambient-background"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="brand">
+                <img src="assets/icon.png" alt="Mantrix Logo" class="brand-icon">
+                <span class="brand-text">Mantrix</span>
+            </a>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#deployment">Deployment</a>
+                <a href="#docs">Documentation</a>
+                <a href="#download" class="btn-primary-small">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <div class="hero-badge">v2.5 Release Available</div>
+                <h1 class="hero-title">The Future of AI Inference <br><span class="gradient-text">Deploy Anywhere</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Mantrix is a technically impressive inference engine tailored for enterprise adoption. Local LLMs,
+                    multi-cloud runtimes, and a privacy-first architecture setup in seconds.
+                </p>
+                <div class="hero-cta">
+                    <a href="#download" class="btn-primary">Download Engine</a>
+                    <a href="#docs" class="btn-secondary">Read the Docs</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="glow-orb"></div>
+                <img src="assets/icon.png" alt="Mantrix AI Core" class="hero-image">
+                <div class="floating-card card-1">
+                    <div class="dot green"></div> <span class="mono">OpenAI-Compatible API</span>
+                </div>
+                <div class="floating-card card-2">
+                    <div class="dot blue"></div> <span class="mono">Helm & Terraform Ready</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="features" id="features">
+            <div class="section-header">
+                <h2>Unmatched Capabilities</h2>
+                <p>Engineered for maximum scale without compromising on privacy.</p>
+            </div>
+            <div class="feature-grid">
+                <div class="feature-card interactive">
+                    <div class="icon-wrapper">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                            <line x1="8" y1="21" x2="16" y2="21"></line>
+                            <line x1="12" y1="17" x2="12" y2="21"></line>
+                        </svg>
+                    </div>
+                    <h3>Local LLM Runtime</h3>
+                    <p>Run advanced models locally with hardware acceleration. Keep your sensitive data strictly
+                        on-premises.</p>
+                </div>
+                <div class="feature-card interactive">
+                    <div class="icon-wrapper">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
+                            </path>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                            <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                        </svg>
+                    </div>
+                    <h3>Multi-Provider Cloud</h3>
+                    <p>Seamlessly integrate and fallback to the cloud using our unified inference switchboard layer.</p>
+                </div>
+                <div class="feature-card interactive">
+                    <div class="icon-wrapper">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="3"></circle>
+                            <path
+                                d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3>Agentic Capabilities via MCP</h3>
+                    <p>Built-in extensions and tools for Model Context Protocol agents. Expand intelligence easily.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="code-preview" id="deployment">
+            <div class="code-container interactive">
+                <div class="code-header">
+                    <div class="circles">
+                        <span class="circle red"></span>
+                        <span class="circle yellow"></span>
+                        <span class="circle green"></span>
+                    </div>
+                    <div class="code-title">Terminal - Deploy Mantrix</div>
+                </div>
+                <div class="code-body" id="typewriter-code"></div>
+            </div>
+            <div class="deployment-text">
+                <h2>Effortless Deployment</h2>
+                <p>Deploy to production fast using our robust deployment primitives. Whether it's bare-metal, Kubernetes
+                    using Helm, or cloud providers via Terraform, Mantrix easily integrates into your pipeline.</p>
+                <ul class="check-list">
+                    <li><span class="check">✓</span> Pre-compiled binaries for Linux 32/64-bit</li>
+                    <li><span class="check">✓</span> Built-in hardware telemetry</li>
+                    <li><span class="check">✓</span> Enterprise-grade security audits</li>
+                </ul>
+            </div>
+            <section class="download-section" id="download">
+                <div class="section-header">
+                    <h2>Download Mantrix</h2>
+                    <p>Get the latest pre-compiled binaries for your platform.</p>
+                </div>
+                <div class="download-grid">
+                    <a href="downloads/mantrix-linux-amd64" class="download-card interactive" download>
+                        <div class="icon-wrapper">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M12 15V3m0 12l-4-4m4 4l4-4M2 17l.621 2.485A2 2 0 0 0 4.561 21h14.878a2 2 0 0 0 1.94-1.515L22 17">
+                                </path>
+                            </svg>
+                        </div>
+                        <h3>Linux 64-bit</h3>
+                        <p>mantrix-linux-amd64</p>
+                    </a>
+                    <a href="downloads/mantrix-windows-amd64.exe" class="download-card interactive" download>
+                        <div class="icon-wrapper">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M12 15V3m0 12l-4-4m4 4l4-4M2 17l.621 2.485A2 2 0 0 0 4.561 21h14.878a2 2 0 0 0 1.94-1.515L22 17">
+                                </path>
+                            </svg>
+                        </div>
+                        <h3>Windows 64-bit</h3>
+                        <p>mantrix-windows-amd64.exe</p>
+                    </a>
+                    <a href="downloads/mantrix-windows-386.exe" class="download-card interactive" download>
+                        <div class="icon-wrapper">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M12 15V3m0 12l-4-4m4 4l4-4M2 17l.621 2.485A2 2 0 0 0 4.561 21h14.878a2 2 0 0 0 1.94-1.515L22 17">
+                                </path>
+                            </svg>
+                        </div>
+                        <h3>Windows 32-bit</h3>
+                        <p>mantrix-windows-386.exe</p>
+                    </a>
+                </div>
+            </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="assets/icon.png" alt="Mantrix" width="32" height="32">
+                <span>Mantrix Engine</span>
+            </div>
+            <div class="footer-links">
+                <a href="#">Github</a>
+                <a href="#">Twitter</a>
+                <a href="#">Documentation</a>
+                <a href="#">Privacy</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Mantrix AI. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
